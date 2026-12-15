@@ -89,5 +89,4 @@ Aplikasi membutuhkan koneksi internet untuk mengambil data game.
 
 ## Penulis
 
-Ahmad Zakky Ilyas Fanani, NIM 240605110187, Kelas C
-Teknik Informatika, UIN Maulana Malik Ibrahim Malang
+Ahmad Zakky Ilyas Fanani, NIM 240605110187, UIN Maulana Malik Ibrahim Malang
