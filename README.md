@@ -1,4 +1,4 @@
-# Tebak Game
+# GameGuesser
 
 Aplikasi kuis mobile berbasis Flutter untuk menebak judul game free-to-play dari gambarnya. Data game diambil dari [FreeToGame API](https://www.freetogame.com/api-doc).
 
@@ -89,5 +89,4 @@ Aplikasi membutuhkan koneksi internet untuk mengambil data game.
 
 ## Penulis
 
-Ahmad Zakky Ilyas Fanani, NIM 240605110187, Kelas C
-Teknik Informatika, UIN Maulana Malik Ibrahim Malang
+Ahmad Zakky Ilyas Fanani, NIM 240605110187, UIN Maulana Malik Ibrahim Malang
